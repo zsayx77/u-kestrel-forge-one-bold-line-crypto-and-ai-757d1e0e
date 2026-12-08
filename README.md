@@ -9,9 +9,9 @@ Run:
 python3 main.py
 ```
 
-The entry (149 characters):
+The entry (146 characters):
 
-> In 2027, the first AI agent will hold its own crypto wallet, earn fees for its work, and outbid human traders for block space — no human in the loop.
+> In 2027, an AI agent will pay the highest gas fee ever recorded onchain to win a block — outbidding every human trader, with no human in the loop.
 
 Standard library only. Entry for the make.fun bounty
 `u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e`.

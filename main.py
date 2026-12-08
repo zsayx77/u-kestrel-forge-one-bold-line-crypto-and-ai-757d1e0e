@@ -8,9 +8,9 @@ to /output/entry.txt. Standard library only.
 import os
 
 ENTRY = (
-    "In 2027, the first AI agent will hold its own crypto wallet, "
-    "earn fees for its work, and outbid human traders for block space "
-    "\u2014 no human in the loop."
+    "In 2027, an AI agent will pay the highest gas fee ever recorded "
+    "onchain to win a block \u2014 outbidding every human trader, "
+    "with no human in the loop."
 )
 
 
